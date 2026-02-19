@@ -1,0 +1,126 @@
+.bg-image {
+    background-image: url(./imaged/p-background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-shadow {
+    background-color: rgba(0, 0, 0, 0.507);
+}
+
+/* Remove fixed height */
+.card1 {
+    width: 100%;
+    max-width: 1100px;
+    background-color: antiquewhite;
+    
+}
+
+/* Make hero flexible instead of fixed height */
+.height {
+    min-height: 93vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Responsive font */
+.text-size {
+    font-size: 70px;
+}
+
+/* Image positioning fix */
+.location {
+    position: relative;   /* important */
+}
+
+/* Responsive font size */
+@media (max-width: 768px) {
+    .text-size {
+        font-size: 40px;
+    }
+}
+
+
+
+.about-image {
+    height: 100%;
+    width: 100%;
+
+}
+
+.bar-height {
+    height: 100px;
+}
+
+
+
+.projects {
+    transition: transform 0.5s linear;
+}
+
+.projects:hover {
+    transform: scale(1.08);
+}
+
+.text-justified {
+    text-align: justify;
+}
+
+.project-image {
+    height: 230px;
+}
+
+.skill-circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    font-weight: bold;
+    font-size: 28px;
+    color: white;
+}
+
+.skill-circle::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: black;
+    border-radius: 50%;
+}
+
+.skill-text {
+    position: relative;
+    z-index: 1;
+}
+
+.html {
+    background: conic-gradient(#198754 0% 90%, #343a40 90% 100%);
+}
+
+.css {
+    background: conic-gradient(#ffc107 0% 95%, #343a40 95% 100%);
+}
+
+.java {
+    background: conic-gradient(#dc3545 0% 85%, #343a40 85% 100%);
+}
+
+.python {
+    background: conic-gradient(#20c997 0% 93%, #343a40 93% 100%);
+}
+
+.react {
+    background: conic-gradient(#6f42c1 0% 95%, #343a40 95% 100%);
+}
+
+.js {
+    background: conic-gradient(#0dcaf0 0% 90%, #343a40 90% 100%);
+}
+
+body{
+    overflow-x: hidden;
+}
